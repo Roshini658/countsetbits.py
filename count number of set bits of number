@@ -1,0 +1,17 @@
+# number
+n = 13
+
+# stores count of set bits
+count = 0
+
+# keep removing the last set bit
+while n > 0:
+
+    # remove rightmost set bit
+    n = n & (n - 1)
+
+    # increase count
+    count += 1
+
+# print answer
+print(count)
